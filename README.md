@@ -150,6 +150,7 @@ Collection of links to materials related to performance testing.
  ## Monitoring
   - [How to Monitor Your Server Health & Performance During a JMeter Load Test](https://www.blazemeter.com/blog/how-monitor-your-server-health-performance-during-jmeter-load-test)
  - https://jmeter-plugins.org/wiki/PerfMon/
+ - [isdownnow.com](https://isdownnow.com/) - Free instant website downtime and HTTP status checker (no signup required)
  - [Cassandra performance monitoring](https://cassandra-zone.com/performance-monitoring/)
  - [Measure Anything, Measure Everything](https://codeascraft.com/2011/02/15/measure-anything-measure-everything/)
  - [Actionable Metrics - Enabling Decision-Making in Netﬂix’s Decentralized Environment(video+slides)](https://www.infoq.com/presentations/Netflix-Metrics)
